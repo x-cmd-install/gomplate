@@ -30,8 +30,8 @@ x install gomplate
 
 评分最低的几项:
 
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (1/10) — Found 5/30 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -48,22 +48,22 @@ x install gomplate
 
 ## 流行度
 
-- **Star**: 3,222 · **Fork**: 230 · **开放 issue**: 451 · **贡献者**: 71
+- **Star**: 3,222 · **Fork**: 230 · **开放 issue**: 452 · **贡献者**: 71
 
 ## 累计统计
 
-- **发布数**: 78 · **已合并 PR**: 1799 · **开放 PR**: 11 · **已关闭 issue**: 443 · **开放 issue**: 8 · **提交数**: 2859
+- **发布数**: 78 · **已合并 PR**: 1799 · **开放 PR**: 12 · **已关闭 issue**: 443 · **开放 issue**: 9 · **提交数**: 2859
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 62 | 7 | 0 | 0 | 52 |
-| last60d | 2026-10-03 | 2 | 147 | 10 | 2 | 0 | 159 |
-| 90d | 2026-09-03 | 2 | 167 | 10 | 2 | 0 | 176 |
-| last180d | 2026-06-05 | 3 | 236 | 10 | 6 | 0 | 238 |
-| 360d | 2025-12-07 | 5 | 361 | 10 | 19 | 1 | 371 |
-| last720d | 2024-12-12 | 9 | 448 | 10 | 47 | 2 | 451 |
+| 30d | 2026-11-04 | 0 | 54 | 8 | 0 | 1 | 52 |
+| last60d | 2026-10-05 | 2 | 147 | 11 | 2 | 1 | 159 |
+| 90d | 2026-09-05 | 2 | 167 | 11 | 2 | 1 | 176 |
+| last180d | 2026-06-07 | 3 | 236 | 11 | 6 | 1 | 238 |
+| 360d | 2025-12-09 | 5 | 361 | 11 | 19 | 2 | 371 |
+| last720d | 2024-12-14 | 9 | 447 | 11 | 47 | 3 | 450 |
 
 ## Release 资产
 
@@ -110,4 +110,4 @@ gomplate 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261202.yml` · 2026-12-02T23:57:09Z._
+_数据快照: `data/card/261204.yml` · 2026-12-04T01:49:08Z._
