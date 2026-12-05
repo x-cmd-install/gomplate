@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 54 | 8 | 0 | 1 | 52 |
-| last60d | 2026-10-05 | 2 | 147 | 11 | 2 | 1 | 159 |
-| 90d | 2026-09-05 | 2 | 167 | 11 | 2 | 1 | 176 |
-| last180d | 2026-06-07 | 3 | 236 | 11 | 6 | 1 | 238 |
-| 360d | 2025-12-09 | 5 | 361 | 11 | 19 | 2 | 371 |
-| last720d | 2024-12-14 | 9 | 447 | 11 | 47 | 3 | 450 |
+| 30d | 2026-11-05 | 0 | 51 | 8 | 0 | 1 | 52 |
+| last60d | 2026-10-06 | 2 | 147 | 11 | 2 | 1 | 159 |
+| 90d | 2026-09-06 | 2 | 167 | 11 | 2 | 1 | 176 |
+| last180d | 2026-06-08 | 3 | 233 | 11 | 6 | 1 | 238 |
+| 360d | 2025-12-10 | 5 | 361 | 11 | 19 | 2 | 371 |
+| last720d | 2024-12-15 | 9 | 447 | 11 | 47 | 3 | 449 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for gomplate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:49:07Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:30:17Z._
