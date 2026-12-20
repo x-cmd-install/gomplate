@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 1835 · **Open PRs**: 13 · **Closed issues**: 444 · **Open issues**: 8 · **Commits**: 2895
+- **Releases**: 79 · **Merged PRs**: 1837 · **Open PRs**: 14 · **Closed issues**: 444 · **Open issues**: 8 · **Commits**: 2897
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 54 | 5 | 1 | 0 | 55 |
-| last60d | 2026-10-20 | 2 | 141 | 10 | 3 | 0 | 141 |
-| 90d | 2026-09-20 | 3 | 190 | 12 | 3 | 0 | 200 |
-| last180d | 2026-06-22 | 4 | 262 | 12 | 7 | 0 | 270 |
-| 360d | 2025-12-24 | 6 | 393 | 12 | 19 | 1 | 407 |
-| last720d | 2024-12-29 | 9 | 473 | 12 | 48 | 2 | 474 |
+| 30d | 2026-11-20 | 1 | 52 | 6 | 1 | 0 | 43 |
+| last60d | 2026-10-21 | 2 | 137 | 11 | 1 | 0 | 109 |
+| 90d | 2026-09-21 | 3 | 192 | 13 | 3 | 0 | 197 |
+| last180d | 2026-06-23 | 4 | 263 | 13 | 6 | 0 | 272 |
+| 360d | 2025-12-25 | 6 | 395 | 13 | 19 | 1 | 409 |
+| last720d | 2024-12-30 | 9 | 475 | 13 | 48 | 2 | 476 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for gomplate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:01:09Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T06:07:09Z._
