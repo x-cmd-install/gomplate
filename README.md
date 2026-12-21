@@ -14,11 +14,11 @@ x install gomplate
 
 ## Code insight
 
-Total: **32,109** lines of code across **261** files in the top 5 languages.
+Total: **32,112** lines of code across **261** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 25,292 | 1,985 | 5,016 | 227 |
+| Go | 25,295 | 1,987 | 5,016 | 227 |
 | Yaml | 5,473 | 7 | 150 | 22 |
 | Css | 530 | 10 | 42 | 8 |
 | Json | 287 | 0 | 0 | 3 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.3.2` (2026-12-19)
-- **Last commit**: 2026-12-19
+- **Last commit**: 2026-12-20
 - **Assets in release**: 31
 
 ## Popularity
 
-- **Stars**: 3,226 · **Forks**: 232 · **Open issues**: 452 · **Contributors**: 71
+- **Stars**: 3,226 · **Forks**: 232 · **Open issues**: 452 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 1837 · **Open PRs**: 14 · **Closed issues**: 444 · **Open issues**: 8 · **Commits**: 2897
+- **Releases**: 79 · **Merged PRs**: 1841 · **Open PRs**: 12 · **Closed issues**: 444 · **Open issues**: 8 · **Commits**: 2901
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 52 | 6 | 1 | 0 | 43 |
-| last60d | 2026-10-21 | 2 | 137 | 11 | 1 | 0 | 109 |
-| 90d | 2026-09-21 | 3 | 192 | 13 | 3 | 0 | 197 |
-| last180d | 2026-06-23 | 4 | 263 | 13 | 6 | 0 | 272 |
-| 360d | 2025-12-25 | 6 | 395 | 13 | 19 | 1 | 409 |
-| last720d | 2024-12-30 | 9 | 475 | 13 | 48 | 2 | 476 |
+| 30d | 2026-11-21 | 1 | 56 | 4 | 1 | 0 | 47 |
+| last60d | 2026-10-22 | 2 | 133 | 9 | 1 | 0 | 113 |
+| 90d | 2026-09-22 | 3 | 196 | 11 | 3 | 0 | 201 |
+| last180d | 2026-06-24 | 4 | 266 | 11 | 6 | 0 | 276 |
+| 360d | 2025-12-26 | 6 | 399 | 11 | 19 | 1 | 413 |
+| last720d | 2024-12-31 | 9 | 479 | 11 | 48 | 2 | 480 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for gomplate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T06:07:09Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:30:51Z._
