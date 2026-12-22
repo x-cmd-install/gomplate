@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v5.3.2` (2026-12-19)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-22
 - **Assets in release**: 31
 
 ## Popularity
 
-- **Stars**: 3,226 · **Forks**: 232 · **Open issues**: 452 · **Contributors**: 72
+- **Stars**: 3,226 · **Forks**: 233 · **Open issues**: 453 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 1841 · **Open PRs**: 12 · **Closed issues**: 444 · **Open issues**: 8 · **Commits**: 2901
+- **Releases**: 79 · **Merged PRs**: 1845 · **Open PRs**: 13 · **Closed issues**: 444 · **Open issues**: 9 · **Commits**: 2905
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 56 | 4 | 1 | 0 | 47 |
-| last60d | 2026-10-22 | 2 | 133 | 9 | 1 | 0 | 113 |
-| 90d | 2026-09-22 | 3 | 196 | 11 | 3 | 0 | 201 |
-| last180d | 2026-06-24 | 4 | 266 | 11 | 6 | 0 | 276 |
-| 360d | 2025-12-26 | 6 | 399 | 11 | 19 | 1 | 413 |
-| last720d | 2024-12-31 | 9 | 479 | 11 | 48 | 2 | 480 |
+| 30d | 2026-11-22 | 1 | 60 | 5 | 1 | 1 | 51 |
+| last60d | 2026-10-23 | 1 | 136 | 10 | 1 | 1 | 117 |
+| 90d | 2026-09-23 | 3 | 200 | 12 | 3 | 1 | 205 |
+| last180d | 2026-06-25 | 4 | 270 | 12 | 6 | 1 | 280 |
+| 360d | 2025-12-27 | 6 | 403 | 12 | 19 | 2 | 417 |
+| last720d | 2025-01-01 | 9 | 483 | 12 | 48 | 3 | 484 |
 
 ## Release assets
 
@@ -110,4 +110,4 @@ Install metadata for gomplate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:30:51Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:18:45Z._
