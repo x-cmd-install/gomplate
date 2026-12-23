@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v5.3.2` (2026-12-19)
+- **Latest**: `v5.3.3` (2026-12-22)
 - **Last commit**: 2026-12-22
 - **Assets in release**: 31
 
@@ -52,54 +52,54 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 79 · **Merged PRs**: 1845 · **Open PRs**: 13 · **Closed issues**: 444 · **Open issues**: 9 · **Commits**: 2905
+- **Releases**: 80 · **Merged PRs**: 1850 · **Open PRs**: 11 · **Closed issues**: 444 · **Open issues**: 9 · **Commits**: 2910
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 60 | 5 | 1 | 1 | 51 |
-| last60d | 2026-10-23 | 1 | 136 | 10 | 1 | 1 | 117 |
-| 90d | 2026-09-23 | 3 | 200 | 12 | 3 | 1 | 205 |
-| last180d | 2026-06-25 | 4 | 270 | 12 | 6 | 1 | 280 |
-| 360d | 2025-12-27 | 6 | 403 | 12 | 19 | 2 | 417 |
-| last720d | 2025-01-01 | 9 | 483 | 12 | 48 | 3 | 484 |
+| 30d | 2026-11-23 | 2 | 62 | 3 | 1 | 1 | 56 |
+| last60d | 2026-10-24 | 2 | 131 | 8 | 1 | 1 | 122 |
+| 90d | 2026-09-24 | 4 | 205 | 10 | 3 | 1 | 210 |
+| last180d | 2026-06-26 | 5 | 275 | 10 | 6 | 1 | 285 |
+| 360d | 2025-12-28 | 7 | 408 | 10 | 19 | 2 | 422 |
+| last720d | 2025-01-02 | 10 | 488 | 10 | 48 | 3 | 489 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums-v5.3.2_sha256.txt](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/checksums-v5.3.2_sha256.txt) | 1.2 KiB | `other` |
-| [checksums-v5.3.2_sha512.txt](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/checksums-v5.3.2_sha512.txt) | 2.0 KiB | `other` |
-| [gomplate_darwin-amd64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_darwin-amd64) | 103.1 MiB | `native/darwin/x64` |
-| [gomplate_darwin-amd64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_darwin-amd64.spdx.json) | 276.3 KiB | `native/darwin/x64` |
-| [gomplate_darwin-arm64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_darwin-arm64) | 96.7 MiB | `native/darwin/arm64` |
-| [gomplate_darwin-arm64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_darwin-arm64.spdx.json) | 274.9 KiB | `native/darwin/arm64` |
-| [gomplate_freebsd-amd64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_freebsd-amd64) | 99.6 MiB | `other` |
-| [gomplate_freebsd-amd64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_freebsd-amd64.spdx.json) | 275.2 KiB | `other` |
-| [gomplate_linux-386](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-386) | 91.3 MiB | `other` |
-| [gomplate_linux-386.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-386.spdx.json) | 271.7 KiB | `other` |
-| [gomplate_linux-amd64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-amd64) | 99.7 MiB | `native/linux/x64` |
-| [gomplate_linux-amd64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-amd64.spdx.json) | 274.2 KiB | `native/linux/x64` |
-| [gomplate_linux-arm64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-arm64) | 92.6 MiB | `native/linux/arm64` |
-| [gomplate_linux-arm64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-arm64.spdx.json) | 272.7 KiB | `native/linux/arm64` |
-| [gomplate_linux-armv6](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-armv6) | 92.8 MiB | `native/linux/arm` |
-| [gomplate_linux-armv6.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-armv6.spdx.json) | 272.7 KiB | `native/linux/arm` |
-| [gomplate_linux-armv7](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-armv7) | 92.6 MiB | `native/linux/arm` |
-| [gomplate_linux-armv7.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-armv7.spdx.json) | 272.7 KiB | `native/linux/arm` |
-| [gomplate_linux-ppc64le](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-ppc64le) | 98.7 MiB | `other` |
-| [gomplate_linux-ppc64le.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-ppc64le.spdx.json) | 273.7 KiB | `other` |
-| [gomplate_linux-s390x](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-s390x) | 101.9 MiB | `other` |
-| [gomplate_linux-s390x.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_linux-s390x.spdx.json) | 272.7 KiB | `other` |
-| [gomplate_solaris-amd64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_solaris-amd64) | 99.6 MiB | `other` |
-| [gomplate_solaris-amd64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_solaris-amd64.spdx.json) | 275.2 KiB | `other` |
-| [gomplate_windows-386.exe](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_windows-386.exe) | 94.2 MiB | `native/win/x64` |
-| [gomplate_windows-386.exe.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_windows-386.exe.spdx.json) | 286.4 KiB | `native/win/x64` |
-| [gomplate_windows-amd64.exe](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_windows-amd64.exe) | 102.2 MiB | `native/win/x64` |
-| [gomplate_windows-amd64.exe.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_windows-amd64.exe.spdx.json) | 289.2 KiB | `native/win/x64` |
-| [gomplate_windows-amd64.zip](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/gomplate_windows-amd64.zip) | 28.5 MiB | `native/win/x64` |
-| [v5.3.2.sha256](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/v5.3.2.sha256) | 65 B | `other` |
-| [v5.3.2.sha512](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.2/v5.3.2.sha512) | 129 B | `other` |
+| [checksums-v5.3.3_sha256.txt](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/checksums-v5.3.3_sha256.txt) | 1.2 KiB | `other` |
+| [checksums-v5.3.3_sha512.txt](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/checksums-v5.3.3_sha512.txt) | 2.0 KiB | `other` |
+| [gomplate_darwin-amd64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_darwin-amd64) | 103.3 MiB | `native/darwin/x64` |
+| [gomplate_darwin-amd64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_darwin-amd64.spdx.json) | 277.8 KiB | `native/darwin/x64` |
+| [gomplate_darwin-arm64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_darwin-arm64) | 97.3 MiB | `native/darwin/arm64` |
+| [gomplate_darwin-arm64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_darwin-arm64.spdx.json) | 276.3 KiB | `native/darwin/arm64` |
+| [gomplate_freebsd-amd64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_freebsd-amd64) | 99.5 MiB | `other` |
+| [gomplate_freebsd-amd64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_freebsd-amd64.spdx.json) | 276.7 KiB | `other` |
+| [gomplate_linux-386](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-386) | 91.0 MiB | `other` |
+| [gomplate_linux-386.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-386.spdx.json) | 273.2 KiB | `other` |
+| [gomplate_linux-amd64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-amd64) | 99.6 MiB | `native/linux/x64` |
+| [gomplate_linux-amd64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-amd64.spdx.json) | 275.7 KiB | `native/linux/x64` |
+| [gomplate_linux-arm64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-arm64) | 92.9 MiB | `native/linux/arm64` |
+| [gomplate_linux-arm64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-arm64.spdx.json) | 274.2 KiB | `native/linux/arm64` |
+| [gomplate_linux-armv6](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-armv6) | 92.4 MiB | `native/linux/arm` |
+| [gomplate_linux-armv6.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-armv6.spdx.json) | 274.2 KiB | `native/linux/arm` |
+| [gomplate_linux-armv7](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-armv7) | 92.4 MiB | `native/linux/arm` |
+| [gomplate_linux-armv7.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-armv7.spdx.json) | 274.2 KiB | `native/linux/arm` |
+| [gomplate_linux-ppc64le](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-ppc64le) | 98.8 MiB | `other` |
+| [gomplate_linux-ppc64le.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-ppc64le.spdx.json) | 275.2 KiB | `other` |
+| [gomplate_linux-s390x](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-s390x) | 102.2 MiB | `other` |
+| [gomplate_linux-s390x.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-s390x.spdx.json) | 274.2 KiB | `other` |
+| [gomplate_solaris-amd64](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_solaris-amd64) | 99.5 MiB | `other` |
+| [gomplate_solaris-amd64.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_solaris-amd64.spdx.json) | 276.7 KiB | `other` |
+| [gomplate_windows-386.exe](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_windows-386.exe) | 93.9 MiB | `native/win/x64` |
+| [gomplate_windows-386.exe.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_windows-386.exe.spdx.json) | 287.9 KiB | `native/win/x64` |
+| [gomplate_windows-amd64.exe](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_windows-amd64.exe) | 102.3 MiB | `native/win/x64` |
+| [gomplate_windows-amd64.exe.spdx.json](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_windows-amd64.exe.spdx.json) | 290.7 KiB | `native/win/x64` |
+| [gomplate_windows-amd64.zip](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_windows-amd64.zip) | 28.5 MiB | `native/win/x64` |
+| [v5.3.3.sha256](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/v5.3.3.sha256) | 65 B | `other` |
+| [v5.3.3.sha512](https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/v5.3.3.sha512) | 129 B | `other` |
 
 ## Improve this data
 
@@ -110,4 +110,4 @@ Install metadata for gomplate lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:18:45Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:35:04Z._
