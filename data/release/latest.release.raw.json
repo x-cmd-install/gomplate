@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1199,
       "digest": "sha256:37bb990087c1ca22890d4837e8d6dcf2ec4a218008096061fe9f810bd7b45090",
-      "download_count": 28,
+      "download_count": 90,
       "created_at": "2026-12-22T22:03:40Z",
       "updated_at": "2026-12-22T22:03:40Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/checksums-v5.3.3_sha256.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2031,
       "digest": "sha256:e2685cb51fd465f5e1289e2d9bdbb286950f18aef9bbc281ae31bd83eb6937f7",
-      "download_count": 34,
+      "download_count": 38,
       "created_at": "2026-12-22T22:03:40Z",
       "updated_at": "2026-12-22T22:03:40Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/checksums-v5.3.3_sha512.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 108314480,
       "digest": "sha256:a4529577fa3d4de396a6ab35090105f5549da7d4a9ce2b1f737d4b672d023827",
-      "download_count": 16,
+      "download_count": 51,
       "created_at": "2026-12-22T22:03:40Z",
       "updated_at": "2026-12-22T22:03:53Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_darwin-amd64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 284490,
       "digest": "sha256:22a104bf0989bb6806d2b7976b499b1f614b189e2dc6ee43324f588b50858cc7",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:03:40Z",
       "updated_at": "2026-12-22T22:03:41Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_darwin-amd64.spdx.json"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 102038034,
       "digest": "sha256:28bad5260e83e507bb8d8808cf3dca933506d15c2851720d5ce514453cee2b7d",
-      "download_count": 21,
+      "download_count": 65,
       "created_at": "2026-12-22T22:03:40Z",
       "updated_at": "2026-12-22T22:03:59Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_darwin-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 282968,
       "digest": "sha256:bf6bf28627a570c7a62fdd24eefdd5305b238db7be0b6322219ae74f54b475b0",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:03:41Z",
       "updated_at": "2026-12-22T22:03:41Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_darwin-arm64.spdx.json"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 104374442,
       "digest": "sha256:a0a69e0fafdc0050fd8eb0243ced18ee47f878a550e98cb3d1e8a75eaebb2858",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:03:41Z",
       "updated_at": "2026-12-22T22:03:54Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_freebsd-amd64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 283350,
       "digest": "sha256:885e07105e9c02689c3e5d1c18ef75ca6451a5315700ae7b806f3d15c07cc236",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:03:41Z",
       "updated_at": "2026-12-22T22:03:41Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_freebsd-amd64.spdx.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 95371424,
       "digest": "sha256:9210921e5c76a26f002e324a2171746b05e6d42cac9a069cf2d742919c843626",
-      "download_count": 3,
+      "download_count": 7,
       "created_at": "2026-12-22T22:03:42Z",
       "updated_at": "2026-12-22T22:03:51Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-386"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 279725,
       "digest": "sha256:6c54deb6fc8d37cda1d1f29358e3db4cc6afde77300e1569fa5f649405f812f5",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-22T22:03:42Z",
       "updated_at": "2026-12-22T22:03:43Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-386.spdx.json"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 104456352,
       "digest": "sha256:8e79f0edc79d4fed2f8cd8f2d7510077a7a68e23068f00696a5b04efd4e76250",
-      "download_count": 416,
+      "download_count": 1529,
       "created_at": "2026-12-22T22:03:43Z",
       "updated_at": "2026-12-22T22:04:06Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-amd64"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 282294,
       "digest": "sha256:dd76bab2b5ed38a0c11fbf8505569f4502fdf8fee5735fdd0fa8ca7e06f49b72",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-22T22:03:51Z",
       "updated_at": "2026-12-22T22:03:52Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-amd64.spdx.json"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 97452192,
       "digest": "sha256:e9bbb64efaf109a74d1a024c2030578f6eecec5c4185492a244f29223baf4741",
-      "download_count": 106,
+      "download_count": 267,
       "created_at": "2026-12-22T22:03:52Z",
       "updated_at": "2026-12-22T22:04:00Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-arm64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 280775,
       "digest": "sha256:e947d5cd8bc7f93ba189fd4f1c6ac2b917afa4298b9b58887749871ee9561c27",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:03:54Z",
       "updated_at": "2026-12-22T22:03:54Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-arm64.spdx.json"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 96927904,
       "digest": "sha256:439245d85ea29bcd34b01b10265b312431237f96b2e4fb7d9f9cfa21943407e4",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-22T22:03:54Z",
       "updated_at": "2026-12-22T22:03:59Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-armv6"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 280775,
       "digest": "sha256:1056337c0514192a4555dfc26c35a69470e99f1623dc56f26d98df6e036fa513",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:03:54Z",
       "updated_at": "2026-12-22T22:03:55Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-armv6.spdx.json"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 96927904,
       "digest": "sha256:c46f83363530e495ae6d2d27d6872ab38b67e7a5dc9fe25ba683ebacf1d7d8f2",
-      "download_count": 26,
+      "download_count": 45,
       "created_at": "2026-12-22T22:03:55Z",
       "updated_at": "2026-12-22T22:03:59Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-armv7"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 280775,
       "digest": "sha256:e15ee50be96ca2d778bad442d80ada6cd3fbff040602415b03d512a070d10e4f",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:03:59Z",
       "updated_at": "2026-12-22T22:03:59Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-armv7.spdx.json"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 103547040,
       "digest": "sha256:c91b8829cc111b4f2fd02d3127dae49bdc055a2f5f12999aea925c9846dfa738",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:03:59Z",
       "updated_at": "2026-12-22T22:04:04Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-ppc64le"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 281825,
       "digest": "sha256:733cfc1da18bbec766105696b314145a83eb10949898fe9d94ffc477bfd581d8",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:04:00Z",
       "updated_at": "2026-12-22T22:04:00Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-ppc64le.spdx.json"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 107151520,
       "digest": "sha256:76f65440da2bae40695fa3d90bd9b7d0fdf3b5056ad97ba4b56545043ab32e2b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:04:00Z",
       "updated_at": "2026-12-22T22:04:05Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-s390x"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 280775,
       "digest": "sha256:438b774ecc4a29d5ca37639f77ab95a2810eec55d164ea9e06ac99945b4f1048",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-22T22:04:00Z",
       "updated_at": "2026-12-22T22:04:01Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_linux-s390x.spdx.json"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 104382727,
       "digest": "sha256:0b372db4c10daad49881466212444b1f3148495764403cf7f25203177d670d1b",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-22T22:04:01Z",
       "updated_at": "2026-12-22T22:04:25Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_solaris-amd64"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 283350,
       "digest": "sha256:766b027de37e8561ab1f74c146274c2bdcd135485c3ecdda35e9991aebf34fba",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-22T22:04:01Z",
       "updated_at": "2026-12-22T22:04:02Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_solaris-amd64.spdx.json"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 98411008,
       "digest": "sha256:236c435e07224174ec3f1d1bfa54c165e1d51451031d250014a8b6dfe4b490b9",
-      "download_count": 9,
+      "download_count": 25,
       "created_at": "2026-12-22T22:04:02Z",
       "updated_at": "2026-12-22T22:04:08Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_windows-386.exe"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 294826,
       "digest": "sha256:b042e75d1a0ca0c94a7cf5ac4fbe0994dfe5dc3c16de66b3e92bf1c0b6dfa5ed",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-22T22:04:04Z",
       "updated_at": "2026-12-22T22:04:05Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_windows-386.exe.spdx.json"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 107280896,
       "digest": "sha256:1fef2088571b83aab44728ce8f5ad7d1f9510471b32ca99224ebcc6ffbda4a52",
-      "download_count": 27,
+      "download_count": 94,
       "created_at": "2026-12-22T22:04:05Z",
       "updated_at": "2026-12-22T22:04:10Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_windows-amd64.exe"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 297664,
       "digest": "sha256:c8d3db597798429689d942d4fc15a889eed38de7f45fcdad72bc3ea684723a88",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-22T22:04:05Z",
       "updated_at": "2026-12-22T22:04:06Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_windows-amd64.exe.spdx.json"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 29850369,
       "digest": "sha256:4b9d3bb2917dcb3780d9e890dfa5a8e0c0067d7b1e3b8128f93eaefe143471a9",
-      "download_count": 9,
+      "download_count": 15,
       "created_at": "2026-12-22T22:04:06Z",
       "updated_at": "2026-12-22T22:04:08Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/gomplate_windows-amd64.zip"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:2cf0aa11e61932ce7228314dc76c2ab70f062c31425874d0c63049f983e09d0c",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-22T22:04:28Z",
       "updated_at": "2026-12-22T22:04:28Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/v5.3.3.sha256"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 129,
       "digest": "sha256:5ce09a9ca9f4e02df70db6cea6b08ec4caf2e2ece37e36697a229e47ba279fc8",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-22T22:04:28Z",
       "updated_at": "2026-12-22T22:04:28Z",
       "browser_download_url": "https://github.com/hairyhenderson/gomplate/releases/download/v5.3.3/v5.3.3.sha512"
